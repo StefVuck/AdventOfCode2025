@@ -1,0 +1,9 @@
+*
+
+!*.txt
+!*.zig
+!*.md
+!*.py
+!*.sh
+!Makefile
+!.gitignore
